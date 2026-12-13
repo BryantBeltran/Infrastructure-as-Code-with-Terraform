@@ -3,6 +3,8 @@
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 
+Walkthrough link: [Lab 04 Walkthrough](https://www.loom.com/share/cfc4cf5fb28d4534b0e77124b1c61140)
+
 Using Terraform in Azure Cloud Shell, I deployed a resource group, virtual network, and subnet from code, added a Network Security Group without touching existing resources, and removed everything with one command.
 
 **Why it matters:** clicking through the portal is slow and leaves no record. Code can be reviewed, versioned in Git, and redeployed identically, which means fewer mistakes, faster recovery, and a full change history.
